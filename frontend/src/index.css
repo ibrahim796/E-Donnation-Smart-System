@@ -1,0 +1,23 @@
+/* frontend/src/index.css */
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* C'est ici que la magie opère : On force la largeur à 100% */
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 100vw; /* 100% de la largeur de l'écran */
+  min-height: 100vh;
+  background-color: #f0f2f5; /* Gris très clair pro */
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
